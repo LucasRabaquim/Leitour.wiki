@@ -1,6 +1,6 @@
-# Método disponíveis
+# Books API
 
-## Books API
+## Métodos disponíveis
 | Nome             | Identificação               | Tipo    | Descrição                                                      |
 |------------------|-----------------------------|---------|----------------------------------------------------------------|
 | Id               | works/{id}.json             | String  | Retorna dados sobre o livro especificado.                      |
@@ -9,6 +9,7 @@
 | Bookshelves      | works/{id}/bookshelves.json | String  | Retorna dados sobre quantas pessoas leram, estão lendo, ou querem ler um livro especificado. |
 | Rating           | works/{id}/ratings.json     | String  | Retorna dados sobre a classificação de um livro especificado.  |
 
+### Dados retornados
 | Nome          | Tipo   | Descrição                                           |
 | ------------- | ------ | --------------------------------------------------- |
 | title         | String | Título do livro                                     |
