@@ -1,5 +1,12 @@
 # Authors API
-###                                                                 
+### Métodos disponíveis          
+
+| Nome | Identificação | Tipo | Descrição |
+|----------|----------------|---------|------------------------------------------------------------|
+| Id | authors/{id}.json | String | Retorna dados sobre o autor especificado. |
+| Id | authors/{id}/works.json | String | Retorna dados sobre os trabalhos do autor especificado. |                                                       
+
+### Dados retornados
 | Nome        | Tipo   | Descrição                                           |
 | ----------- | ------ | --------------------------------------------------- |
 | title       | String | Título do livro                                     |
@@ -10,12 +17,6 @@
 | cover       | Int    | Id da capa de livros                                 |
 | subjects    | Array  | Array guarda os tópicos do livro                     |
 | publishers  | Array  | Array guarda o nome das editoras associadas ao livro |
-
-### Dados retornados
-| Nome | Identificação | Tipo | Descrição |
-|----------|----------------|---------|------------------------------------------------------------|
-| Id | authors/{id}.json | String | Retorna dados sobre o autor especificado. |
-| Id | authors/{id}/works.json | String | Retorna dados sobre os trabalhos do autor especificado. |
 
 *Query Parameters*           
 
