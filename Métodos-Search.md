@@ -76,6 +76,6 @@
       <p class="c4 c2"><span class="c6">Os par&acirc;metros retornados s&atilde;o os objetos das API Books, Author e Subject que, em seus atributos, correspondem ao termo realizado na pesquisa.</span></p>
 
 Links de acesso as páginas:
-### API Books: https://github.com/LucasRabaquim/Sovril_api/wiki/M%C3%A9todos-Books-API
-### API Author: https://github.com/LucasRabaquim/Sovril_api/wiki/M%C3%A9todos-Authors-API
-### API Subject: https://github.com/LucasRabaquim/Sovril_api/wiki/M%C3%A9todos-Subject-API
+### <a href="https://github.com/LucasRabaquim/Sovril_api/wiki/M%C3%A9todos-Books-API">API Books </a>
+### <a href="https://github.com/LucasRabaquim/Sovril_api/wiki/M%C3%A9todos-Authors-API">API Author </a>
+### <a href="https://github.com/LucasRabaquim/Sovril_api/wiki/M%C3%A9todos-Subject-API">API Subject </a>
