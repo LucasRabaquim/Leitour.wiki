@@ -1,4 +1,4 @@
-# Authors API
+# Authors API : GET
 ### Métodos disponíveis          
 
 | Nome | Identificação | Tipo | Descrição |
