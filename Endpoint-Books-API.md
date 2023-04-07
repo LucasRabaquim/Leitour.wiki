@@ -1,4 +1,4 @@
-# Books API
+# Books API : GET
 
 ## Métodos disponíveis
 | Nome             | Identificação               | Tipo    | Descrição                                                      |
