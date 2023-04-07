@@ -1,4 +1,4 @@
-# Subject API
+# Subject API : GET
 ### Métodos disponíveis
      
 | Nome        | Identificação             | Tipo    | Descrição                                                                                     |
