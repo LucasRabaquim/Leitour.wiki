@@ -1,4 +1,4 @@
-# Convers API
+# Convers API : GET
 ### É um caso especial por possuir outro link de acesso definido por: covers.openlibrary.org/{tipo}/{identificador}/{id}-{tamanho}.jpg onde:
 
 | Nome          | Parâmetros                              | Tipo    | Descrição                                                                                     |
