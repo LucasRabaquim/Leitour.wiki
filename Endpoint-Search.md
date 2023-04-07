@@ -1,4 +1,4 @@
-# Search API
+# Search API : GET
 ## Métodos disponíveis
  <table class="c11">
          <tr class="c30">
