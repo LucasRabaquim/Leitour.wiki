@@ -1,73 +1,13 @@
 # Search API : GET
 ## Métodos disponíveis
- <table class="c11">
-         <tr class="c30">
-            <td class="c20" colspan="4" rowspan="1">
-               <p class="c4"><span class="c6">Search API</span></p>
-            </td>
-         </tr>
-         <tr class="c5">
-            <td class="c18" colspan="1" rowspan="1">
-               <p class="c4"><span class="c6">Nome</span></p>
-            </td>
-            <td class="c18" colspan="1" rowspan="1">
-               <p class="c4"><span class="c6">Identifica&ccedil;&atilde;o</span></p>
-            </td>
-            <td class="c18" colspan="1" rowspan="1">
-               <p class="c4"><span class="c6">Tipo</span></p>
-            </td>
-            <td class="c18" colspan="1" rowspan="1">
-               <p class="c4"><span class="c6">Descri&ccedil;&atilde;o</span></p>
-            </td>
-         </tr>
-         <tr class="c5">
-            <td class="c18" colspan="1" rowspan="1">
-               <p class="c4"><span class="c6">Search</span></p>
-            </td>
-            <td class="c18" colspan="1" rowspan="1">
-               <p class="c4"><span class="c6">/search.json</span></p>
-            </td>
-            <td class="c18" colspan="1" rowspan="1">
-               <p class="c4"><span class="c6">String</span></p>
-            </td>
-            <td class="c18" colspan="1" rowspan="1">
-               <p class="c4"><span class="c13">Retorna um resultado correspondente com a busca, seja autor ou obra.</span></p>
-            </td>
-         </tr>
-     </table>
+| Search API          |                                    |        |                                                                      |
+|---------------------|------------------------------------|--------|----------------------------------------------------------------------|
+| Nome                | Identificação                      | Tipo   | Descrição                                                            |
+| Search              | /search.json                       | String | Retorna um resultado correspondente com a busca, seja autor ou obra. |
+| Parâmetros de Query |                                    |        |                                                                      |
+| q                   | /search.json?q=mulheres+empilhadas | String | Retorna atributos que estejam relacionados a query especificada      |
+| sort                | /search.json?sort={tipo}           | String | Define a forma em que serão ordenadas as respostas enviadas pela API |
 
- ### Parâmetros de Query
-        
-<table>
-         <tr class="c5">
-            <td class="c18" colspan="1" rowspan="1">
-               <p class="c4"><span class="c6">q</span></p>
-            </td>
-            <td class="c18" colspan="1" rowspan="1">
-               <p class="c4"><span class="c6">/search.json?q=mulheres+empilhadas</span></p>
-            </td>
-            <td class="c18" colspan="1" rowspan="1">
-               <p class="c4"><span class="c6">String</span></p>
-            </td>
-            <td class="c18" colspan="1" rowspan="1">
-               <p class="c4"><span class="c6">&nbsp;Retorna atributos que estejam relacionados a query especificada</span></p>
-            </td>
-         </tr>
-         <tr class="c5">
-            <td class="c18" colspan="1" rowspan="1">
-               <p class="c4"><span class="c6">sort</span></p>
-            </td>
-            <td class="c18" colspan="1" rowspan="1">
-               <p class="c4"><span class="c6">/search.json?sort={tipo}</span></p>
-            </td>
-            <td class="c18" colspan="1" rowspan="1">
-               <p class="c4"><span class="c6">String</span></p>
-            </td>
-            <td class="c18" colspan="1" rowspan="1">
-               <p class="c4"><span class="c6">&nbsp;Define a forma em que ser&atilde;o ordenadas as respostas enviadas pela API</span></p>
-            </td>
-         </tr>
-      </table>
 
 
 <p class="c4 c2"><span class="c6">Os tipo para o par&acirc;metro sort est&atilde;o no link abaixo:</span></p>
