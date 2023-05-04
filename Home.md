@@ -1,6 +1,6 @@
-# Bem vindo a documentação da usada pela da Sovril
+# Bem vindo a documentação da usada pela da Leitour
 
- A Sovril utiliza a API oferecida pela OpenLibrary para mostrar dados sobre os livros que os usuarios estão lendo no momento.
+ A Leitour utiliza a API oferecida pela OpenLibrary para mostrar dados sobre os livros que os usuarios estão lendo no momento.
 
 # API [OpenLibrary](https://openlibrary.org/developers/api)
 A API da OpenLibrary permite o acesso a dados (capa, autor, páginas e muitos outros) de milhões de livros.
