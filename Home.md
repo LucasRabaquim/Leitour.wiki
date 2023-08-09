@@ -1,4 +1,4 @@
-# Bem vindo a documentação da usada pela da Leitour
+# Bem vindo a documentação da Leitour
 
  A Leitour utiliza a API oferecida pela OpenLibrary para mostrar dados sobre os livros que os usuarios estão lendo no momento.
 
